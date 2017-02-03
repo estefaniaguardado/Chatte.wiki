@@ -2,4 +2,4 @@
 
 * Basic architecture
 * Database model definition
-* References
+* [References](https://github.com/EstefaniaGuardado/Chatte/wiki/References)
