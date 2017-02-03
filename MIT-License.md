@@ -1,4 +1,3 @@
-(The MIT License)
 
 Copyright (c) 2016-2017 Estefania Guardado <<fachinacg@gmail.com>>
 
