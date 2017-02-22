@@ -1,2 +1,0 @@
-- [XMPP](https://xmpp.org)
-- [Realm](https://realm.io/products/realm-mobile-database/?gclid=CLqHgpzs89ECFewy0wodbSMEWQ)
