@@ -1,0 +1,1 @@
+![Sequence Diagram that when has log in](/Users/estefaniaguardado/Downloads/Chatte.png)
